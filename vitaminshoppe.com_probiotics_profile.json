@@ -1,0 +1,52 @@
+{
+  "identity": {
+    "name": null,
+    "url": "https://www.vitaminshoppe.com",
+    "tagline": null
+  },
+  "business": {
+    "description": [
+      ""
+    ],
+    "offerings": []
+  },
+  "contact": {
+    "emails": [],
+    "phones": []
+  },
+  "evidence": {
+    "key_pages": {},
+    "social": {}
+  },
+  "probiotics_analysis": {
+    "classification": "Not Relevant information",
+    "total_score": 0,
+    "categorical_scores": {
+      "Core_Products": 0,
+      "Scientific_Proofs": 0,
+      "Quality_Certificates": 0,
+      "application_focuses": 0
+    },
+    "evidence": {
+      "Core_Products": [],
+      "Scientific_Proofs": [],
+      "Quality_Certificates": [],
+      "application_focuses": []
+    },
+    "reasoning": [
+      "No meaningful probiotics evidence"
+    ]
+  },
+  "metadata": {
+    "timestamp": "2025-12-25T15:31:51.377446",
+    "pages_crawled": [
+      "https://www.vitaminshoppe.com"
+    ],
+    "errors": [
+      {
+        "url": "https://www.vitaminshoppe.com",
+        "error": "fetch_failed"
+      }
+    ]
+  }
+}

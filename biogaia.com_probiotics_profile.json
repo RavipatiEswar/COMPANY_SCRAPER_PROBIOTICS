@@ -1,0 +1,81 @@
+{
+  "identity": {
+    "name": "BioGaia",
+    "url": "https://www.biogaia.com/",
+    "tagline": "Each BioGaia product contain unique Lactobacillus reuteri strains that provide their own distinct health benefits. Learn more about BioGaia Probiotics"
+  },
+  "business": {
+    "description": [
+      "\n\n\n\n\n\n\n\n\n\n\n\n\n        BioGaia | Groundbreaking Probiotics Driven By Science\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nen\n\n\n\n\n\n\n\n\n\n  \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nSkip to content\n\n\n\n\n\n\n\n\n\nReceive 15% off using code HEALTHY15 (excludes bundles and multi-packs)\n\n\n\n\n\n\n\n\n\n\n\n\n\n\nCongratulations! Your order qualifies for free shipping\n\n      Spend $50 for free shipping\n    \n\n\nOur office will be closed between Christmas Eve and New Year's Day in order for our employees to sp"
+    ],
+    "offerings": []
+  },
+  "contact": {
+    "emails": [],
+    "phones": []
+  },
+  "evidence": {
+    "key_pages": {
+      "science": "https://www.biogaia.com/pages/science-and-research#MainContent",
+      "research": "https://www.biogaia.com/pages/science-and-research#MainContent",
+      "product": "https://www.biogaia.com/products/prodentis-kids"
+    },
+    "social": {
+      "twitter": "https://www.smilox.com/biogaia-prodentis-kids-probiotic.cfm?source=froogle&utm_source=google&utm_medium=ps&utm_content=BioGaia%20Prodentis%20Kids&utm_campaign=Specialty%20Oral%20Care_Tools%20%26%20Accessories"
+    }
+  },
+  "probiotics_analysis": {
+    "classification": "Probiotics-Focused",
+    "total_score": 20,
+    "categorical_scores": {
+      "Core_Products": 3,
+      "Scientific_Proofs": 3,
+      "Quality_Certificates": 1,
+      "application_focuses": 3
+    },
+    "evidence": {
+      "Core_Products": [
+        "probiotics",
+        "lactobacillus",
+        "cfu"
+      ],
+      "Scientific_Proofs": [
+        "strain",
+        "patent",
+        "research"
+      ],
+      "Quality_Certificates": [
+        "capsule"
+      ],
+      "application_focuses": [
+        "gut health",
+        "digestive health",
+        "colic"
+      ]
+    },
+    "reasoning": [
+      "Probiotics = core business",
+      "Strong science + quality signals"
+    ]
+  },
+  "metadata": {
+    "timestamp": "2025-12-25T13:19:41.992833",
+    "pages_crawled": [
+      "https://www.biogaia.com/pages/science-and-research",
+      "https://www.biogaia.com/products/biogaia-prodentis%C2%AE-probiotic-lozenges-apple",
+      "https://www.biogaia.com/products/biogaia-gastrus%C2%AE-probiotic-capsules",
+      "https://www.biogaia.com/products/biogaia-gastrus%c2%ae-probiotic-capsules",
+      "https://www.biogaia.com/products/biogaia-prodentis%c2%ae-probiotic-lozenges-apple",
+      "https://www.biogaia.com/products/gastrus",
+      "https://www.biogaia.com/products/protectis-chewable-tablets",
+      "https://www.biogaia.com/products/protectis-mum",
+      "https://www.biogaia.com/products/immune-active-kids",
+      "https://www.biogaia.com/products/osfortis",
+      "https://www.biogaia.com/products/prodentis-kids",
+      "https://www.biogaia.com/products/prodentis",
+      "https://www.biogaia.com/",
+      "https://www.biogaia.com/pages/science-and-research#MainContent"
+    ],
+    "errors": []
+  }
+}

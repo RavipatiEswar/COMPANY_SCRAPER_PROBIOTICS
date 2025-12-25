@@ -1,0 +1,83 @@
+{
+  "identity": {
+    "name": "Probiotic Manufacturers & Suppliers",
+    "url": "https://www.uniquebiotech.com",
+    "tagline": "Unique Biotech a largest supplier of Probiotic Manufacturers and suppliers. We develop and manufacture clinically proven probiotics. Contact Us Today!"
+  },
+  "business": {
+    "description": [
+      "Probiotic Manufacturers & Suppliers | Unique Biotech\n\n\n\nHomeAboutProductsStrainsBacillus coagulansBacillus clausiiSaccharomyces boulardiiFeatured strainsResearchServicesBlogsContact usHomeAboutProductsStrainsBacillus coagulansBacillus clausiiSaccharomyces boulardiiFeatured strainsResearchServicesBlogsContact usScience-backed probiotics for a healthier futureScience-backed probiotics for a healthier futureSee our productsUnique Biotech specializes in developing probiotic products of the best qual"
+    ],
+    "offerings": []
+  },
+  "contact": {
+    "emails": [],
+    "phones": []
+  },
+  "evidence": {
+    "key_pages": {
+      "about": "https://www.uniquebiotech.com/about-us#https://twitter.com/Unique_Biotech?t=IiBO9oRfLy9iIbUBR_ZS-g&s=09",
+      "product": "https://www.uniquebiotech.com/probiotics-products/segements#https://twitter.com/Unique_Biotech?t=IiBO9oRfLy9iIbUBR_ZS-g&s=09",
+      "research": "https://www.uniquebiotech.com/research/publications-others"
+    },
+    "social": {
+      "twitter": "#https://twitter.com/Unique_Biotech?t=IiBO9oRfLy9iIbUBR_ZS-g&s=09"
+    }
+  },
+  "probiotics_analysis": {
+    "classification": "Probiotics-Focused",
+    "total_score": 24,
+    "categorical_scores": {
+      "Core_Products": 3,
+      "Scientific_Proofs": 3,
+      "Quality_Certificates": 3,
+      "application_focuses": 3
+    },
+    "evidence": {
+      "Core_Products": [
+        "probiotics",
+        "lactobacillus",
+        "bifidobacterium"
+      ],
+      "Scientific_Proofs": [
+        "clinical trial",
+        "strain",
+        "patent"
+      ],
+      "Quality_Certificates": [
+        "gmp",
+        "capsule",
+        "sachet"
+      ],
+      "application_focuses": [
+        "gut health",
+        "digestive health",
+        "ibs"
+      ]
+    },
+    "reasoning": [
+      "Probiotics = core business",
+      "Strong science + quality signals"
+    ]
+  },
+  "metadata": {
+    "timestamp": "2025-12-25T15:34:24.764086",
+    "pages_crawled": [
+      "https://www.uniquebiotech.com/research/publications-bacillus-clausii",
+      "https://www.uniquebiotech.com/about-us",
+      "https://www.uniquebiotech.com/research-development/clinical-research",
+      "https://www.uniquebiotech.com/animal-probiotics/products",
+      "https://www.uniquebiotech.com/probiotics-products/food-beverages",
+      "https://www.uniquebiotech.com/probiotics-products/segements",
+      "https://www.uniquebiotech.com/about-us#https://twitter.com/Unique_Biotech?t=IiBO9oRfLy9iIbUBR_ZS-g&s=09",
+      "https://www.uniquebiotech.com/research/publications-s-boulardii",
+      "https://www.uniquebiotech.com/research/publications-lacto-salivarius",
+      "https://www.uniquebiotech.com/probiotics-products/segements#https://twitter.com/Unique_Biotech?t=IiBO9oRfLy9iIbUBR_ZS-g&s=09",
+      "https://www.uniquebiotech.com",
+      "https://www.uniquebiotech.com/human-health/products",
+      "https://www.uniquebiotech.com/research/publications-bacillus-coagulans",
+      "https://www.uniquebiotech.com/research/publications-others"
+    ],
+    "errors": []
+  }
+}
